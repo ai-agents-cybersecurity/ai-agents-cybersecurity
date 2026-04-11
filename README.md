@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hey, I'm Nic 👋
 
-<!--
-**ai-agents-cybersecurity/ai-agents-cybersecurity** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI/ML engineer and cybersecurity practitioner building at the intersection of agentic AI, LLM security, and local inference.
 
-Here are some ideas to get you started:
+**📖 Author** of [AI Agents in Cybersecurity](https://github.com/ai-agents-cybersecurity/complete)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**🔬 Open-source work** lives at **[SW3.0 Labs](https://github.com/sw30labs)** — AI security tools, OSCAL compliance-as-code, agentic frameworks, and Apple Silicon inference.
+
+**🔒 Current focus:** [TSLIT](https://github.com/sw30labs/TSLIT) — adversarial evaluation harness for local LLMs, detecting backdoors, affiliation bias, and temporal logic bombs.
+
+---
+
+### Elsewhere
+
+- 🏢 Enterprise AI/ML consulting — Azure, LangChain, LangGraph
+- ✍️ Writing on [LinkedIn](https://linkedin.com) about SW3.0 and the inference-first enterprise
+- 🔧 Car stuff: Hummer H2 with long tubes, cat delete, CAI & HP Tuners
