@@ -6,12 +6,4 @@ AI/ML engineer and cybersecurity practitioner building at the intersection of ag
 
 **🔬 Open-source work** lives at **[SW3.0 Labs](https://github.com/sw30labs)** — AI security tools, OSCAL compliance-as-code, agentic frameworks, and Apple Silicon inference.
 
-**🔒 Current focus:** [TSLIT](https://github.com/sw30labs/TSLIT) — adversarial evaluation harness for local LLMs, detecting backdoors, affiliation bias, and temporal logic bombs.
 
----
-
-### Elsewhere
-
-- 🏢 Enterprise AI/ML consulting — Azure, LangChain, LangGraph
-- ✍️ Writing on [LinkedIn](https://linkedin.com) about SW3.0 and the inference-first enterprise
-- 🔧 Car stuff: Hummer H2 with long tubes, cat delete, CAI & HP Tuners
